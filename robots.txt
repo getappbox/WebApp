@@ -1,2 +1,4 @@
+# Install links must not show up in search results. The page says so itself, with
+# <meta name="robots" content="noindex">, and crawlers only see that if they may read it.
 User-agent: *
-Disallow: /
+Disallow:
